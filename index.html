@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <style>
+            body {                
+                background-color: rgb(188, 202, 228); 
+                color: #43007a;            
+            }
+        </style>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Página Inicial</title>
+    </head>
+    <body>
+        <h1>Página de Login</h1>
+        <form action="dados.php" method="post">
+
+            <fieldset>
+                <legend>Login</legend>
+                <div>
+                    <label for="">Username</label>
+                    <input type="text" name="nome_usuario" id="nome"
+                    placeholder="Digite o nome do usuario">
+                </div>
+                <div>
+                    <label for="">Password:</label>
+                    <input type="password" name="senha" id="senha"
+                    placeholder="Digite sua senha">
+                </div>
+            </fieldset>
+
+            <div>
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
+            </div>
+
+        </form>
+    </body>
+</html>

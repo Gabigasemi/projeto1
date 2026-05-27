@@ -1,0 +1,9 @@
+.botao {
+    position:absolute;
+    left:500px;
+    background-color:blueviolet;
+    border: 2px solid yellow;
+    border-radius: 20px;
+    width: 100px;
+    height: 30px;
+}
